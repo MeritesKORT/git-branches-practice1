@@ -1,1 +1,1 @@
-# git-branches-practice1
+# git-branches-practice1Новая строка от координатора
